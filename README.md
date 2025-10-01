@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 
-I'm currently pursuing my Master's in Autonomous Driving.<br>Exploring the world of Machine Learning, Computer Vision, and AI.<br>Building smart, real-time systems that make vehicles think and act 
+Currently pursuing my Master's in Autonomous Driving.<br>Exploring the world of Machine Learning, Computer Vision, and AI.<br>Building smart, real-time systems that make vehicles think and act 
 
 
 ## 🌐 Socials:
